@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Speech to Text Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎙 Speech to Text Tester</h1>
+
+<h3>🎤 Record from Microphone</h3>
+<button id="start">Start Recording</button>
+<button id="stop" disabled>Stop Recording</button>
+
+<hr>
+
+<h3>📁 Upload Audio File</h3>
+<input type="file" id="audioFile" accept=".wav,.mp3,.ogg,.webm,.m4a">
+<button id="uploadBtn">Upload & Transcribe</button>
+
+<p id="status"></p>
+
+<h3>Recognized Text:</h3>
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
